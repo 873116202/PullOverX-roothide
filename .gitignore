@@ -1,0 +1,6 @@
+# Theos 构建产物
+.theos/
+packages/
+*.deb
+# macOS / 系统
+.DS_Store

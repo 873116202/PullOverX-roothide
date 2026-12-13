@@ -1,0 +1,18 @@
+Package: com.tsangbaby.pulloverx.roothide
+Name: PullOver X (Roothide Rebuild)
+Version: 2.2.2
+Description: 窗口多任务 tweak — 把手开关 / QuickSwitch 快速切换 / 横屏浮动窗口 / 竖屏迷你窗口 / 键盘避让 / 外部链接与通知窗口化。
+ 面向 iOS 15.0 - 18.x 重写，支持 roothide / rootless / rootful。
+ 基于开源 PullOverPro 重构，功能对齐 PullOver X 2.2.2 使用说明。
+ 警告: 此为源码重建工程，私有 API 需真机调试，不保证开箱即用。
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.7100) | libellekit
+Recommends: preferenceloader, com.opa334.altlist
+Conflicts: com.c1d3r.PullOverPro, com.tsangbaby.pulloverx
+Replaces: com.c1d3r.PullOverPro
+Priority: optional
+Architecture: iphoneos-arm64
+Author: rebuild community
+Maintainer: rebuild community
+Homepage: https://github.com/c1d3rdev/PullOver-Pro
+Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/

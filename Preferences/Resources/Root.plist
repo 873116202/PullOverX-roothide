@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>title</key>
+	<string>PullOver X</string>
+	<key>items</key>
+	<array>
+		<!-- ============ 总开关 ============ -->
+		<dict>
+			<key>cell</key><string>PSGroupCell</string>
+			<key>label</key><string>总开关</string>
+			<key>footerText</key><string>关闭后所有手势与窗口均停用；改动通常即时生效，个别布局项需注销（Respring）。</string>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSwitchCell</string>
+			<key>key</key><string>enabled</string>
+			<key>label</key><string>启用 Enable</string>
+			<key>default</key><true/>
+		</dict>
+
+		<!-- ============ 外观与把手 ============ -->
+		<dict>
+			<key>cell</key><string>PSGroupCell</string>
+			<key>label</key><string>外观与把手</string>
+			<key>footerText</key><string>把手是唯一统一入口：轻点开/关窗口，长按唤出 QuickSwitch，双击执行方向相关动作。</string>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSwitchCell</string>
+			<key>key</key><string>leftHanded</string>
+			<key>label</key><string>左手模式</string>
+			<key>default</key><false/>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSwitchCell</string>
+			<key>key</key><string>dualSide</string>
+			<key>label</key><string>双侧把手</string>
+			<key>default</key><false/>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSwitchCell</string>
+			<key>key</key><string>fixedHandle</string>
+			<key>label</key><string>固定把手位置</string>
+			<key>default</key><false/>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSwitchCell</string>
+			<key>key</key><string>activationGuard</string>
+			<key>label</key><string>把手防误触</string>
+			<key>default</key><false/>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSliderCell</string>
+			<key>key</key><string>handleSize</string>
+			<key>label</key><string>把手大小</string>
+			<key>min</key><real>34</real>
+			<key>max</key><real>50</real>
+			<key>showValue</key><true/>
+			<key>default</key><real>34</real>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSliderCell</string>
+			<key>key</key><string>nubHidden</string>
+			<key>label</key><string>收起比例 (%)</string>
+			<key>min</key><real>0</real>
+			<key>max</key>
+			<real>80</real>
+			<key>showValue</key><true/>
+			<key>default</key><real>67</real>
+		</dict>
+
+		<!-- ============ 窗口外观 ============ -->
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>窗口外观</string>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSliderCell</string>
+			<key>key</key><string>portraitRadius</string>
+			<key>label</key><string>竖屏窗口圆角</string>
+			<key>min</key><real>0</real>
+			<key>max</key><real>50</real>
+			<key>default</key><real>20</real>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSliderCell</string>
+			<key>key</key><string>landscapeRadius</string>
+			<key>label</key><string>横屏窗口圆角</string>
+			<key>min</key><real>0</real>
+			<key>max</key><real>50</real>
+			<key>default</key><real>20</real>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSwitchCell</string>
+			<key>key</key><string>hideOnScreenshot</string>
+			<key>label</key><string>截图时隐藏把手</string>
+			<key>default</key><true/>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSwitchCell</string>
+			<key>key</key><string>hideQSLabels</string>
+			<key>label</key><string>隐藏 QuickSwitch 标签</string>
+			<key>default</key><false/>
+		</dict>
+
+		<!-- ============ 行为与键盘 ============ -->
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>行为与键盘</string>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSwitchCell</string>
+			<key>key</key><string>hideInLandscape</string>
+			<key>label</key><string>横屏时隐藏</string>
+			<key>default</key><false/>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSwitchCell</string>
+			<key>key</key><string>haptic</string>
+			<key>label</key><string>震动反馈</string>
+			<key>default</key><true/>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSwitchCell</string>
+			<key>key</key><string>sound</string>
+			<key>label</key><string>声音反馈</string>
+			<key>default</key><true/>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSwitchCell</string>
+			<key>key</key><string>keyboardAvoiding</string>
+			<key>label</key><string>键盘避让</string>
+			<key>default</key><false/>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSwitchCell</string>
+			<key>key</key><string>enlargeLandscapeKeyboard</string>
+			<key>label</key><string>横屏放大键盘/UI</string>
+			<key>default</key><false/>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSwitchCell</string>
+			<key>key</key><string>portraitMini</string>
+			<key>label</key><string>竖屏迷你窗口 (80%)</string>
+			<key>default</key><false/>
+		</dict>
+
+		<!-- ============ 自动收起 ============ -->
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>自动收起</string>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSwitchCell</string>
+			<key>key</key><string>autoNub</string>
+			<key>label</key><string>不活动时自动收起把手</string>
+			<key>default</key><false/>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSliderCell</string>
+			<key>key</key><string>nubAfter</string>
+			<key>label</key><string>自动收起延迟 (秒)</string>
+			<key>min</key><real>1</real>
+			<key>max</key><real>30</real>
+			<key>default</key><real>5</real>
+		</dict>
+
+		<!-- ============ QuickSwitch ============ -->
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>QuickSwitch</string>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSLinkCell</string>
+			<key>key</key><string>QSStyle</string>
+			<key>label</key><string>样式</string>
+			<key>detail</key><string>PSListController</string>
+			<key>title</key><string>样式</string>
+			<key>options</key>
+			<array>
+				<dict><key>label</key><string>最近应用</string><key>value</key><string>Recent Apps</string></dict>
+				<dict><key>label</key><string>收藏应用</string><key>value</key><string>Favorite Apps</string></dict>
+			</array>
+			<key>default</key><string>Recent Apps</string>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSLinkCell</string>
+			<key>key</key><string>favoritePicker</string>
+			<key>label</key><string>选择收藏应用</string>
+			<key>action</key><string>showFavoritePicker:</string>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSliderCell</string>
+			<key>key</key><string>recentAppsCount</string>
+			<key>label</key><string>最近应用数量</string>
+			<key>min</key><real>1</real>
+			<key>max</key><real>99</real>
+			<key>showValue</key><true/>
+			<key>default</key><real>5</real>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSliderCell</string>
+			<key>key</key><string>portraitPerPage</string>
+			<key>label</key><string>竖屏每页应用数</string>
+			<key>min</key><real>1</real>
+			<key>max</key><real>99</real>
+			<key>showValue</key><true/>
+			<key>default</key><real>12</real>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSliderCell</string>
+			<key>key</key><string>landscapePerPage</string>
+			<key>label</key><string>横屏每列应用数</string>
+			<key>min</key><real>1</real>
+			<key>max</key><real>10</real>
+			<key>showValue</key><true/>
+			<key>default</key><real>10</real>
+		</dict>
+
+		<!-- ============ 外部打开 ============ -->
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>外部链接与通知</string>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSwitchCell</string>
+			<key>key</key><string>externalURL</string>
+			<key>label</key><string>外部 URL 窗口化</string>
+			<key>default</key><false/>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSSwitchCell</string>
+			<key>key</key><string>notificationRouting</string>
+			<key>label</key><string>通知横幅窗口化</string>
+			<key>default</key><true/>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSTextFieldCell</string>
+			<key>key</key><string>excludedDomains</string>
+			<key>label</key><string>排除域名</string>
+			<key>placeholder</key><string>example.com, accounts.example.com</string>
+			<key>default</key><string></string>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSLinkCell</string>
+			<key>key</key><string>excludedAppPicker</string>
+			<key>label</key><string>排除的应用</string>
+			<key>action</key><string>showExcludedPicker:</string>
+		</dict>
+
+		<!-- ============ 关于 ============ -->
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>关于</string>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSLinkCell</string>
+			<key>label</key><string>使用说明（在线）</string>
+			<key>action</key><string>openGuide:</string>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSLinkCell</string>
+			<key>label</key><string>开源项目</string>
+			<key>action</key><string>openRepo:</string>
+		</dict>
+		<dict>
+			<key>cell</key><string>PSStaticTextCell</string>
+			<key>label</key><string>依据 PullOver X 2.2.2 使用说明重建 · 需真机调试</string>
+		</dict>
+	</array>
+</dict>
+</plist>

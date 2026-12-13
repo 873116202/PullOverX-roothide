@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="0.9">
+<dict>
+	<key>entry</key>
+	<dict>
+		<key>bundle</key>
+		<string>PullOverXPreferences</string>
+		<key>cell</key>
+		<string>PSLinkCell</string>
+		<key>detail</key>
+		<string>POXPreferencesRootController</string>
+		<key>icon</key>
+		<string>PullOverX@2x.png</string>
+		<key>isController</key>
+		<true/>
+		<key>label</key>
+		<string>PullOver X</string>
+	</dict>
+</dict>
+</plist>
